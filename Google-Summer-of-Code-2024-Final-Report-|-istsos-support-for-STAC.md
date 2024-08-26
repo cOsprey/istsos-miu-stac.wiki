@@ -77,16 +77,16 @@ I am also grateful to the OSGeo Foundation for giving me the chance to work on t
 * ![API page showing collections](https://drive.google.com/uc?id=11IIUVQXQoLP2F9AjwVXNsQY4GWHjBlMB)
 * Image showing collection
 
-* ![API showing items](https://drive.google.com/ud?id=1YAwlcBGgMfmjOZUFP0_8dlRo6ULtYV9j)
+* ![API showing items](https://drive.google.com/uc?id=1YAwlcBGgMfmjOZUFP0_8dlRo6ULtYV9j)
 * Items existing in collection
 
-* ![API query example 1](https://drive.google.com/ud?id=1yCukfnvWdS96Y99QqkJpS51D7--MjJWI)
+* ![API query example 1](https://drive.google.com/uc?id=1yCukfnvWdS96Y99QqkJpS51D7--MjJWI)
 * Querying the API
 
-* ![API query response 1](https://drive.google.com/ud?id=1tfPIWBpLVSBlhRH8yqvAMDOb12nMJ-nJ)
+* ![API query response 1](https://drive.google.com/uc?id=1tfPIWBpLVSBlhRH8yqvAMDOb12nMJ-nJ)
 * Response of the API
 
-* ![Browser showing collection and items on Map](https://drive.google.com/ud?id=14kOZa9VjV2VLjqSw9Fay2OxYxMXr0ZdC)
+* ![Browser showing collection and items on Map](https://drive.google.com/uc?id=14kOZa9VjV2VLjqSw9Fay2OxYxMXr0ZdC)
 * Browser showing the UI 
 
 * ![Broswer filter example](https://drive.google.com/uc?id=1GcIpq3VsO_5PwYD6pXBLeLGG8iHwAlJF)
